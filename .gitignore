@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Models and outputs
+.cache/
+*.safetensors
+*.bin
+*.out
+Qwen3.5-27B-uncensored/
